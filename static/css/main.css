@@ -199,6 +199,62 @@ section .main-body{
     margin-bottom: 0.35rem;
 }
 
+#publications-md .publication-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.45rem;
+}
+
+.pub-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.12rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    line-height: 1.45;
+    letter-spacing: 0.01em;
+}
+
+.pub-badge-published {
+    background: #e6f4ea;
+    color: #137333;
+    border: 1px solid #b7dfbf;
+}
+
+.pub-badge-accepted {
+    background: #e8f0fe;
+    color: #1967d2;
+    border: 1px solid #bfd4fc;
+}
+
+.pub-badge-review {
+    background: #fef3e0;
+    color: #b06000;
+    border: 1px solid #f6d39c;
+}
+
+.pub-badge-venue {
+    background: #f1f0ff;
+    color: #3948d2;
+    border: 1px solid #cfd3ff;
+}
+
+#home-md .badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+    margin-bottom: 1.1rem;
+}
+
+#publications-md .publication-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
 #publications-md .publication-authors,
 #publications-md .publication-venue,
 #publications-md .publication-links {
