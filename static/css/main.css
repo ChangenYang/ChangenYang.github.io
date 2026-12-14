@@ -435,58 +435,107 @@ section .main-body{
     }
 }
 
-.school {
+.schools {
     display: grid;
-    grid-template-columns: clamp(3rem, 8vw, 5rem) minmax(0, 1fr);
-    gap: clamp(.85rem, 2.5vw, 1.75rem);
-    align-items: center;
-    padding: 1rem 0;
-    font-size: .91em;
-    line-height: 1.5;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding: 1.25rem 0;
     break-inside: avoid;
 }
 
+.school {
+    display: grid;
+    grid-template-rows: 5.5rem 1fr;
+    gap: 1rem;
+    justify-items: center;
+    text-align: center;
+    padding: 0 1rem;
+    font-size: 1.05rem;
+    line-height: 1.4;
+}
+
 .school + .school {
-    border-top: 1px solid #dde2eb;
+    border-inline-start: 1px solid #dce1eb;
 }
 
 .school img {
     width: 100%;
-    height: auto;
+    height: 100%;
+    object-fit: contain;
+    max-width: 5.5rem;
 }
 
-.school a {
-    font-size: 1.1em;
+.school-info {
+    display: grid;
+    width: 100%;
+    grid-template-rows: 2.6em auto 1fr auto;
+    gap: .35rem;
+    text-wrap: balance;
+}
+
+.school-info a {
+    align-self: center;
+    color: #192c53;
+    font-size: 1.17em;
+    line-height: 1.15;
     font-weight: 700;
+    text-decoration: none;
 }
 
-.school small {
-    color: #4b5669;
+.school-info a:hover {
+    text-decoration: underline;
 }
 
-.school-status {
-    display: inline-block;
-    margin: .2em 0 .2em .8em;
-    padding: .18em .75em;
-    border-radius: 1em;
-    background: #f5edf9;
-    color: #712785;
-    font: 600 .76em/1.5 system-ui, sans-serif;
-    vertical-align: middle;
+.school-info strong {
+    color: #175693;
+}
+
+.school:first-child strong {
+    color: #762582;
+}
+
+.school-info small {
+    color: #52617b;
+    font-size: .91em;
+    margin-top: .35em;
+}
+
+@media screen and (max-width: 991px) {
+    .schools {
+        grid-template-columns: 1fr;
+        padding: 0;
+    }
+
+    .school {
+        grid-template-columns: clamp(3.5rem, 13vw, 5rem) minmax(0, 1fr);
+        grid-template-rows: auto;
+        align-items: center;
+        text-align: left;
+        padding: 1rem 0;
+        font-size: 1rem;
+    }
+
+    .school + .school {
+        border-inline-start: 0;
+        border-top: 1px solid #dce1eb;
+    }
+
+    .school img {
+        height: auto;
+        max-height: clamp(3.5rem, 13vw, 5rem);
+    }
+
+    .school-info {
+        grid-template-rows: auto;
+        gap: .18rem;
+        text-wrap: wrap;
+    }
+
+    .school-info small {
+        margin-top: 0;
+    }
 }
 
 @media screen and (max-width: 767px) {
-    .school {
-        font-size: 1.05rem;
-        align-items: start;
-    }
-
-    .school-status {
-        display: block;
-        width: fit-content;
-        margin-left: 0;
-    }
-
     #home-subtitle {
         font-size: clamp(1.32rem, 6vw, 1.95rem);
         line-height: 1.3;
@@ -529,8 +578,10 @@ section .main-body{
 
 @media print {
     .school {
-        grid-template-columns: 1.2cm 1fr;
-        padding: .25cm 0;
+        grid-template-rows: 1.3cm 1fr;
+        gap: .2cm;
+        padding: 0 .2cm;
+        font-size: 9pt;
     }
 
     #home-md .school a::after {

@@ -6,7 +6,7 @@
 
 #### About me
 
-I’m a master’s student in Mechanical Engineering (Robotics) at **Hainan University**, advised by [Prof. Zhi Zhou](https://smbf.hainanu.edu.cn/info/1109/7934.htm) and [Prof. Zhuhua Hu](https://huzhuhua.github.io/). In **September 2027**, I plan to join Prof. Ahmed Elazab’s group at **Tsinghua Shenzhen International Graduate School (SIGS)** to study multimodal reasoning and medical image analysis.
+I’m a master’s student in Mechanical Engineering (Robotics) at **Hainan University**. In **September 2027**, I plan to begin my PhD at **Tsinghua Shenzhen International Graduate School (SIGS)**, focusing on multimodal reasoning and medical image analysis.
 
 My research began with coral surveys. How can a detector tell similar species apart when only a few underwater photographs show the differences? I study how models preserve fine texture and how a second sensor can help when an RGB camera loses detail.
 
@@ -17,21 +17,30 @@ My [four first-author papers](#publications) cover efficient coral detection (**
 <div class="schools">
   <div class="school">
     <img src="static/assets/img/schools/tsinghua.png" alt="清华大学校徽">
-    <div><a href="https://www.sigs.tsinghua.edu.cn/en/">Tsinghua University</a><span class="school-status">Incoming PhD Student · 2027</span>
-    <div>Shenzhen International Graduate School · Information and Communication Engineering</div>
-    <small>Expected start in September 2027 · Prof. Ahmed Elazab</small></div>
+    <div class="school-info">
+      <a href="https://www.sigs.tsinghua.edu.cn/en/">Tsinghua University</a>
+      <strong>Incoming PhD Student</strong>
+      <span>Information and Communication Engineering</span>
+      <small>September 2027</small>
+    </div>
   </div>
   <div class="school">
-    <img src="static/assets/img/schools/hainan.jpg" alt="海南大学校徽">
-    <div><a href="https://www.hainanu.edu.cn/">Hainan University</a>
-    <div>M.Eng. in Mechanical Engineering (Robotics)</div>
-    <small>September 2024 – June 2027 (expected) · Prof. Zhi Zhou and Prof. Zhuhua Hu</small></div>
+    <img src="static/assets/img/schools/hainan.svg" alt="海南大学校徽">
+    <div class="school-info">
+      <a href="https://www.hainanu.edu.cn/">Hainan University</a>
+      <strong>M.Eng. Student</strong>
+      <span>Mechanical Engineering (Robotics)</span>
+      <small>Sep 2024 – Jun 2027 (expected)</small>
+    </div>
   </div>
   <div class="school">
     <img src="static/assets/img/schools/henan.png" alt="河南工学院校徽">
-    <div><a href="https://www.hait.edu.cn/">Henan Institute of Technology</a>
-    <div>B.Eng. in Mechanical Design and Automation</div>
-    <small>2020–2024 · Ranked 2nd of 35</small></div>
+    <div class="school-info">
+      <a href="https://www.hait.edu.cn/">Henan Institute of Technology</a>
+      <strong>B.Eng. Graduate</strong>
+      <span>Mechanical Design and Automation</span>
+      <small>2020–2024 · Ranked 2nd of 35</small>
+    </div>
   </div>
 </div>
 
