@@ -4,32 +4,33 @@
   <a href="mailto:ChangenYang@hainanu.edu.cn"><img src="https://img.shields.io/badge/Email-ChangenYang%40hainanu.edu.cn-3948d2" alt="Email"></a>
 </div>
 
-#### Self-introduction
+#### About me
 
 <div class="intro-text">
-Hello! 😊 I am currently an M.Eng. candidate in Robotics Engineering at Hainan University (2024–2027, expected), jointly supervised by Prof. <a href="https://smbf.hainanu.edu.cn/info/1109/7934.htm">Zhi Zhou</a> and Prof. <a href="https://huzhuhua.github.io/">Zhuhua Hu</a>. I have been conditionally admitted as an incoming Ph.D. student (Sep. 2027, expected) in Information and Communication Engineering at <strong>Tsinghua Shenzhen International Graduate School (SIGS), Tsinghua University</strong>, where I will work with Prof. <strong>Ahmed Elazab</strong> on trustworthy multimodal AI and medical image analysis.
+I study how computer vision systems can recognize objects when image quality changes. My work began with a practical problem on coral reefs. How can a detector tell similar species apart when some appear in only a few underwater photographs? I now study how models can use infrared or depth information when RGB alone is unreliable.
 </div>
 
-#### News
+I am a master's student in mechanical engineering (robotics) at **Hainan University**, supervised by [Prof. Zhi Zhou](https://smbf.hainanu.edu.cn/info/1109/7934.htm) and [Prof. Zhuhua Hu](https://huzhuhua.github.io/). I have received provisional admission to the PhD program in Information and Communication Engineering at **Tsinghua Shenzhen International Graduate School (SIGS)**. I expect to join Prof. Ahmed Elazab's group in September 2027 to study multimodal reasoning and medical image analysis.
 
-- **[2026.11]** Our paper **ACSR** (*Rethinking when, where, and how to fuse...*) was officially accepted (Nov. 24) and published online (Nov. 26) in ***Information Fusion*** (Vol. 141, 2027, 105024, CAS Q1 Top)! [50-Day Free Paper](https://authors.elsevier.com/a/1oCaQ5a7-H2yIb) (valid until Jan. 20, 2027) &middot; [DOI](https://doi.org/10.1016/j.inffus.2026.105024) &middot; [Code](https://github.com/ChangenYang/ACSR) (full source release coming soon).
-- **[2026.11]** Conditionally admitted to **Tsinghua Shenzhen International Graduate School (SIGS)** as a 2027 Ph.D. student in Information and Communication Engineering (supervised by Prof. Ahmed Elazab).
-- **[2026.11]** Open-sourced [**Campus-Patrol-Agent**](https://github.com/ChangenYang/Campus-Patrol-Agent) — a human-robot-camera collaborative campus inspection agent integrating Gemini Tool Calling, deterministic FSM guardrails, ACSR multimodal vision, and a 3D digital twin.
-- **[2026.08]** **CoralTexture** was accepted (Poster) by **ECCV 2026 · The 2nd Workshop on Marine Vision**, and **SOAR-Mamba** was accepted by **PRCV 2026 (Main Conference)**.
-- **[2026.04]** **CG-LiteNet** was published online in ***Engineering Applications of Artificial Intelligence (EAAI)*** (Vol. 175, 2026, 114637, CAS Q1 Top). [DOI](https://doi.org/10.1016/j.engappai.2026.114637) &middot; [Code](https://github.com/ChangenYang/CoralGrad-LiteNet)
+My [four first-author papers](#publications) cover efficient coral detection (**CG-LiteNet**), species-level recognition (**CoralTexture**) and multimodal object detection (**SOAR-Mamba** and **ACSR**). I also co-authored studies on coral health in *Water Research* and the *Journal of Hazardous Materials*.
+
+#### Recent work
+
+- **Dec 2026 · Open source** — I released the [ACSR training code](https://github.com/ChangenYang/ACSR) with five model configurations and [12 training recipes](https://github.com/ChangenYang/ACSR/blob/main/MODEL_ZOO.md) across six detection benchmarks.
+- **Nov 2026 · Publication** — [ACSR](https://doi.org/10.1016/j.inffus.2026.105024) appeared online in *Information Fusion*. The model learns where to exchange features when the reliability of two sensors changes.
+- **Nov 2026 · Campus inspection** — For the SLAI selection camp, I developed [Campus-Patrol-Agent](https://github.com/ChangenYang/Campus-Patrol-Agent), a prototype that coordinates fixed cameras, a mobile robot and a human operator. A 3D campus view shows where an event occurred and how it was handled.
 
 #### Education
 
-- **Sep. 2027 (Expected)**: Ph.D. Student (Incoming), Information and Communication Engineering, **Tsinghua Shenzhen International Graduate School (SIGS), Tsinghua University**.
-- **Sep. 2024 – Jun. 2027 (Expected)**: M.Eng., Robotics Engineering, **Hainan University**.
-- **Sep. 2020 – Jun. 2024**: B.Eng., Mechanical Design and Automation, **Henan Institute of Technology** (GPA: 3.50/4.00, Rank: 2/35).
+- **Tsinghua University, Shenzhen International Graduate School** · Provisional admission to the PhD program in Information and Communication Engineering, expected entry September 2027.
+- **Hainan University** · Master's program in Mechanical Engineering, robotics track, September 2024 – June 2027 (expected).
+- **Henan Institute of Technology** · BEng in Mechanical Design and Automation, 2020–2024. Ranked 2nd of 35.
 
-#### Research Interests
+#### Research interests
 
-- Condition-Dependent Multimodal Fusion (RGB-IR, RGB-Depth, and Multimodal Medical Imaging).
-- Efficient Visual Recognition, Small-Object Detection, and Underwater Computer Vision.
-- Controllable Diffusion-Based Data Augmentation and Fine-Grained Benchmark Construction.
-- Trustworthy Vision-Language Agents and Foundation Model Adaptation.
+- Multimodal perception and reasoning when sensors disagree or image quality degrades.
+- Underwater imaging, fine-grained coral recognition and reef health assessment.
+- Vision-language models for medical imaging and human-supervised robotic inspection.
 
 #### Contact
 

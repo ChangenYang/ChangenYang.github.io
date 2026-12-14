@@ -12,10 +12,13 @@
     </div>
     <div class="publication-authors"><span class="author-highlight">Changen Yang</span>, Wei Zhang, Zhuhua Hu, Xi Liang, Jian Luo, Wenhao Jiang, Gaosheng Liu, Ahmed Elazab<sup>*</sup>, Zhi Zhou<sup>*</sup>.</div>
     <div class="publication-venue"><em>Information Fusion</em>, Vol. 141, 105024, 2027 (Available online Nov. 26, 2026).</div>
+    <div class="publication-summary">ACSR learns when and where to exchange features between paired image streams. ACSR-M reached <strong>64.33 AP</strong> on M³FD and <strong>64.8 AP</strong> on DroneVehicle with horizontal boxes.</div>
     <div class="publication-links">
       <a href="https://authors.elsevier.com/a/1oCaQ5a7-H2yIb">[50-Day Free Paper (until 2027-01-20)]</a>
       <a href="https://doi.org/10.1016/j.inffus.2026.105024">[DOI]</a>
-      <a href="https://github.com/ChangenYang/ACSR">[Code (Full Release Coming Soon)]</a>
+      <a href="https://github.com/ChangenYang/ACSR">[Training code]</a>
+      <a href="https://github.com/ChangenYang/ACSR/blob/main/MODEL_ZOO.md">[Results]</a>
+      <a href="https://github.com/ChangenYang/ACSR/blob/main/CITATION.bib">[BibTeX]</a>
     </div>
   </div>
 </div>
@@ -32,6 +35,7 @@
     </div>
     <div class="publication-authors"><span class="author-highlight">Changen Yang</span>, Wei Zhang, Ahmed Elazab<sup>*</sup>, Zhi Zhou<sup>*</sup>, Zhuhua Hu, Jian Luo, Hua Li, Wenhao Jiang.</div>
     <div class="publication-venue"><em>Chinese Conference on Pattern Recognition and Computer Vision (<strong>PRCV</strong>)</em>, 2026 (Camera-Ready).</div>
+    <div class="publication-summary">SOAR-Mamba pairs a Mamba branch for RGB with a lighter CNN for the second sensor. Selective bridges exchange features at intermediate scales. The large model reached <strong>59.5 AP</strong> on M³FD.</div>
   </div>
 </div>
 
@@ -47,6 +51,7 @@
     </div>
     <div class="publication-authors"><span class="author-highlight">Changen Yang</span>, Wei Zhang, Chenchen Ge, Ahmed Elazab, Xi Liang, Shijin Wang, Qiyi Xu, Mengni Lei, Zhi Zhou<sup>*</sup>, Zhuhua Hu<sup>*</sup>, Jian Luo, Kai Tang, Zongxiu Wu.</div>
     <div class="publication-venue"><em><strong>ECCV 2026</strong> · The 2nd Workshop on Marine Vision</em>, 2026.</div>
+    <div class="publication-summary">CoralTexture combines field imagery and targeted synthetic examples for rare classes. The benchmark contains <strong>11,612 images</strong> and <strong>26,343 instances</strong> across 54 fine-grained labels.</div>
   </div>
 </div>
 
@@ -62,9 +67,10 @@
     </div>
     <div class="publication-authors"><span class="author-highlight">Changen Yang</span>, Zhi Zhou<sup>*</sup>, Zhuhua Hu<sup>*</sup>, Zhaoxuan Lu, Yijun Shen, Wei Zhang, Xi Liang.</div>
     <div class="publication-venue"><em>Engineering Applications of Artificial Intelligence (<strong>EAAI</strong>)</em>, Vol. 175, 114637, 2026.</div>
+    <div class="publication-summary">CG-LiteNet uses image gradients to preserve fine coral textures across scales. With diffusion-based data augmentation, the <strong>2.1-million-parameter</strong> detector reached <strong>84.8% mAP50</strong> on the coral detection benchmark.</div>
     <div class="publication-links">
       <a href="https://doi.org/10.1016/j.engappai.2026.114637">[DOI]</a>
-      <a href="https://github.com/ChangenYang/CoralGrad-LiteNet">[Code]</a>
+      <a href="https://github.com/ChangenYang/CoralGrad-LiteNet-Underwater-small-object-detection-framework-">[Code]</a>
     </div>
   </div>
 </div>

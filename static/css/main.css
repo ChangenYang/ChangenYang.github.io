@@ -262,6 +262,13 @@ section .main-body{
     line-height: 2.2rem;
 }
 
+#publications-md .publication-summary {
+    margin-top: 0.55em;
+    font-size: 0.94em;
+    line-height: 1.55;
+    color: #34435a;
+}
+
 #publications-md .publication-venue em,
 #publications-md .publication-venue strong {
     font-style: italic;
